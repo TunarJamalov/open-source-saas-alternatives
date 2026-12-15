@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T18:52:12.301Z",
+  "fetchedAt": "2026-12-15T01:04:25.980Z",
   "repos": {
     "uptime-monitor": {
       "stars": 0,
@@ -157,7 +157,7 @@
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-11-30T18:47:57Z",
+      "pushedAt": "2026-12-07T18:52:13Z",
       "createdAt": "2026-08-14T14:40:51Z",
       "description": "Catalog of self-hosted, open-source alternatives to paid SaaS products",
       "topics": [
@@ -177,15 +177,15 @@
         },
         {
           "login": "github-actions[bot]",
-          "contributions": 7,
+          "contributions": 8,
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
           "url": "https://github.com/apps/github-actions"
         }
       ],
       "release": null,
       "lastCommit": {
-        "sha": "b97d8c1",
-        "date": "2026-11-30T18:47:56Z",
+        "sha": "c687eb0",
+        "date": "2026-12-07T18:52:12Z",
         "message": "Refresh site data"
       }
     }
