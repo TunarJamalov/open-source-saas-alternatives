@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-15T01:04:25.980Z",
+  "fetchedAt": "2026-12-21T14:41:14.036Z",
   "repos": {
     "uptime-monitor": {
       "stars": 0,
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-11-15T12:34:28Z",
+      "pushedAt": "2026-12-20T12:33:02Z",
       "createdAt": "2026-08-14T14:49:25Z",
       "description": "Self-hosted uptime monitor with status page and alerts (UptimeRobot alternative)",
       "topics": [
@@ -44,7 +44,7 @@
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-11-29T22:06:21Z",
+      "pushedAt": "2026-12-20T22:05:16Z",
       "createdAt": "2026-10-11T17:30:26Z",
       "description": "Self-hosted post scheduler for Mastodon and Bluesky (Typefully alternative)",
       "topics": [
@@ -82,7 +82,7 @@
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-11-29T15:43:21Z",
+      "pushedAt": "2026-12-20T15:43:01Z",
       "createdAt": "2026-10-11T18:06:56Z",
       "description": "Self-hosted link shortener with click statistics (Bitly alternative)",
       "topics": [
@@ -120,7 +120,7 @@
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-11-29T02:33:48Z",
+      "pushedAt": "2026-12-20T02:33:07Z",
       "createdAt": "2026-10-11T18:31:57Z",
       "description": "Self-hosted appointment booking page (Calendly alternative)",
       "topics": [
@@ -157,7 +157,7 @@
       "forks": 0,
       "openIssues": 1,
       "license": "MIT",
-      "pushedAt": "2026-12-07T18:52:13Z",
+      "pushedAt": "2026-12-15T01:04:27Z",
       "createdAt": "2026-08-14T14:40:51Z",
       "description": "Catalog of self-hosted, open-source alternatives to paid SaaS products",
       "topics": [
@@ -177,15 +177,15 @@
         },
         {
           "login": "github-actions[bot]",
-          "contributions": 8,
+          "contributions": 9,
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
           "url": "https://github.com/apps/github-actions"
         }
       ],
       "release": null,
       "lastCommit": {
-        "sha": "c687eb0",
-        "date": "2026-12-07T18:52:12Z",
+        "sha": "a400017",
+        "date": "2026-12-15T01:04:26Z",
         "message": "Refresh site data"
       }
     }
